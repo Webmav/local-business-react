@@ -7,6 +7,10 @@ export default function NavBar() {
         orderMenu.classList.toggle("hidden")
     }
 
+    function orderPageClicked() {
+        alert("Please wait a minute ( you may experience server lag).")
+    }
+
     return(
         <div>
             <nav
@@ -19,31 +23,32 @@ export default function NavBar() {
 
                 <ul id='menu-list' className="flex max-md:hidden">
                     <NavLink 
-                        to="/"
+                        to="/menu"
                     >
                         <li className='hover:text-yellow-100'>Menu</li>
                     </NavLink>
 
                     <NavLink 
-                        to="/"
+                        to="/track"
                     >
                         <li className='hover:text-yellow-100'>Track</li>
                     </NavLink>
 
                     <NavLink 
-                        to="/"
+                        to="/contacts"
                     >
                         <li className='hover:text-yellow-100'>Contacts</li>
                     </NavLink>
 
                     <NavLink 
-                        to="/"
+                        to="/about-us"
                     >
                         <li className='hover:text-yellow-100'>About us</li>
                     </NavLink>
 
                     <NavLink
                         to='/admin/orders'
+                        onClick={orderPageClicked}
                     >
                         <li className='hover:text-yellow-100'>Orders</li>
                     </NavLink>

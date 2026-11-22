@@ -10,13 +10,13 @@ export default function SlidingMenu() {
             id="sliding-menu" 
             className="flex justify-self-center gap-[50px] px-[25px] py-[30px] radius-[25px]"
         >
-            {/*
+            
             <img 
                 src={menuOne}
                 alt="menu-one" id="menu-one" 
                 className="w-[75%] md:w-[250px] h-[100%] md:h-[250px] rounded justify-self-center"
             />
-             
+                
             <img 
                 src={menuTwo}
                 alt="menu-two" id="menu-two" 
@@ -39,7 +39,7 @@ export default function SlidingMenu() {
                 src={menuFive}
                 alt="menu-five" id="menu-five" 
                 className="w-[75%] md:w-[250px] h-[100%] md:h-[250px] rounded justify-self-center"
-            /> */}
+            />
         </div>
     )
 }

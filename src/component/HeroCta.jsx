@@ -6,7 +6,7 @@ export default function HeroCta() {
     }
 
     return(
-        <div className="py-[25px]">
+        <div id='hero-cta' className="py-[25px]">
             <div className="flex justify-center">
                 <h2 className="font-bold text-xl text-center md:text-2xl my-[15px] max-md:max-w-[300px]">The True Taste of Nadapuram, Crafted for Connoisseurs.</h2>
             </div>

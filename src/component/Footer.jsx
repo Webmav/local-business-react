@@ -3,7 +3,7 @@ import FooterCopyright from "./FooterCopyright"
 export default function Footer() {
     return(
         <>
-            <footer className="flex max-md:flex-col max-md:gap-[15px] justify-between px-[75px] py-[25px] bg-red-500 text-yellow-300 border border-red-700">
+            <footer className="flex max-md:flex-col max-md:gap-[15px] justify-between px-[75px] py-[25px] bg-white text-black shadow-[0rem_1.8rem_4rem_0rem_black]">
                 <h1 className="max-md:self-center">FineFood</h1>
 
                 <ul className="even-columns">

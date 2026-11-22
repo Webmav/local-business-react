@@ -1,15 +1,13 @@
-import fineFoodImg from '../assets/img/fine-food.jpg';
-
 export default function Hero() {
     return(
         <div 
         id="main-img"
-        className='flex justify-center'
+        className='relative flex justify-center top-[-107px]'
         >
             <img 
-                src={fineFoodImg}
+                src="public/img/Cosme_0.webp"
                 alt="Image of fine food or something" 
-                className="w-[70%] h-[70%] justify-self-center rounded"
+                className="w-[100%] h-[100%] justify-self-center rounded"
             />
         </div>
     )

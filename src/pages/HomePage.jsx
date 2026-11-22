@@ -6,7 +6,7 @@ export default function HomePage() {
     return(
         <div 
             id='HomePage'
-            className="bg-red-300 py-[25px]"
+            className="bg-green-900 py-[25px] text-white"
         >
 
             <Hero />

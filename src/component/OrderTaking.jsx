@@ -1431,7 +1431,7 @@ export default function OrderTaking({ addOrderSubmit }) {
         <div className="flex justify-center">
             <div
                 id="order-menu"
-                className = "absolute top-[10%] drop-shadow-2xl rounded-xl bg-white max-md:w-[325px] md:w-[750px] hidden"
+                className = "absolute top-[10%] drop-shadow-2xl rounded-xl bg-white max-md:w-[325px] md:w-[750px] hidden z-100"
             >
                 <button
                     className="absolute top-[25px] md:top-[50px] right-[25px] md:right-[50px] "
@@ -2115,7 +2115,7 @@ export default function OrderTaking({ addOrderSubmit }) {
                     <div className="flex justify-center">
                         <button
                             id='confirm-order'
-                            className="rounded border border-black px-[7.5px] py-[2.5px] hover:bg-red-600 hover:text-yellow-100 mt-[15px]"
+                            className="rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 hover:text-yellow-100 mt-[15px]"
                         >
                             Confirm Order
                         </button>

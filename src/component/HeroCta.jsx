@@ -12,7 +12,7 @@ export default function HeroCta() {
             </div>
 
             <div className="flex justify-center">
-                <h3 className="max-w-[900px] text-center font-semibold my-[12.5px] ">
+                <h3 className="max-w-[900px] text-center my-[12.5px] ">
                         Experience the authentic heritage of Malabari cuisine.
                         We blend time-honored recipes with the finest local ingredients to bring unforgettable flavors
                         straight to your table.

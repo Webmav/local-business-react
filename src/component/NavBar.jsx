@@ -103,7 +103,7 @@ export default function NavBar() {
             </ul>
 
             <button
-                className="rounded border border-black px-[7.5px] py-[2.5px] hover:bg-red-600 hover:text-yellow-100 max-md:hidden"
+                className="rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 hover:text-yellow-100 max-md:hidden"
                 onClick={Order}
             >
                 Order

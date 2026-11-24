@@ -2,23 +2,23 @@ export default function AboutUs() {
     return(
         <div 
             id="about-us"
-            className="px-[75px]"
+            className="flex flex-col items-center px-[75px] scroll-my-[7.5rem]"
         >
             <h1 className="text-[12px] md:text-[24px] font-bold">Our Story</h1>
 
-            <p className="md:pt-[24px] md:text-[18px] ">
+            <p className="md:pt-[24px] md:text-[18px] text-center w-[1500px] ">
                 Fine Food began in Nadapuram with a simple belief: a good meal should feel like being at home. 
                 Our recipes come from Malabar kitchens, where spices are ground fresh, rice is cooked with patience, 
                 and nobody rushes the flavour.
             </p>
 
-            <p className="md:pt-[24px] md:text-[18px] ">
+            <p className="md:pt-[24px] md:text-[18px] text-center w-[1400px] ">
                 We keep things honest. We use local ingredients, cook in small batches, and prepare each dish 
                 the way it has been made here for generations. From smoky grilled chicken on fragrant rice to our spicy 
                 starters, everything on your table is made with care.
             </p>
 
-            <p className="md:pt-[24px] md:text-[18px] ">
+            <p className="md:pt-[24px] md:text-[18px] text-center w-[1300px] ">
                 Today you can find us in Nadapuram, Kallachi, Kozhikode and Thalassery. The warmth is the same 
                 in every branch. Come in with family or friends, or order from home, and let us serve you.
             </p>

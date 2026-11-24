@@ -2,14 +2,14 @@ export default function Contacts() {
     return(
         <div 
             id="contacts"
-            className="flex flex-col md:items-center px-[75px] py-[24px] md:gap-[12px]"
+            className="flex flex-col md:items-center px-[75px] py-[24px] md:gap-[12px] scroll-my-[5rem]"
         >
             <h1 className="text-yellow-300 md:text-[14px] ">CONTACT</h1>
             <h1 className="font-bold md:text-[28px]">Get in Touch</h1>
             <h2 className="md:text-[20px] text-green-100">We'd love to hear from you. Table bookings and bulk orders welcome.</h2>
 
             <div className="flex gap-[24px] py-[24px] justify-center mx-auto">
-                <div className="flex flex-col md:gap-[24px] bg-white w-[600px] min-h-[550px] text-black px-[50px] py-[25px] rounded-[24px] ">
+                <div className="flex flex-col md:gap-[24px] bg-white w-[600px] h-[575px] text-black px-[50px] py-[12.5px] rounded-[24px] ">
                     <h1 className="font-bold md:text-[28px] ">Quick contact</h1>
 
                     <a 
@@ -63,7 +63,7 @@ export default function Contacts() {
                     <hr className="border-t border-gray-200"/>
 
                     <div
-                        className="px-[24px] pb-[24px] md:gap-[24px] rounded-[18px] flex w-full"
+                        className="px-[24px] md:gap-[24px] rounded-[18px] flex w-full"
                     >
                         <div className="flex justify-center items-center">
                             <svg className="icon | md:h-[40px] md:w-[40px] ">

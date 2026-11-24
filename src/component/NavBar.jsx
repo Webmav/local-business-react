@@ -34,16 +34,16 @@ export default function NavBar() {
                 className="flex max-md:justify-center items-center font-bold max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px] max-md:text-black max-md:h-[300px] max-md:w-[250px] "
             >
                 <a 
-                    href="#hero-cta"
+                    href="/#"
                 >
                     <li 
-                        className='hover:text-yellow-100'
+                        className='hover:text-yellow-100 max-md:hidden'
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
                         } }
                     >
-                        Menu</li>
+                        Home</li>
                 </a>
 
                 <a 
@@ -57,6 +57,19 @@ export default function NavBar() {
                         } }
                     >
                         About us</li>
+                </a>
+
+                <a 
+                    href="#menu"
+                >
+                    <li 
+                        className='hover:text-yellow-100'
+                        onClick={ () => { 
+                            setMenuVisible(false)
+                            menuListClosing()    
+                        } }
+                    >
+                        Menu</li>
                 </a>
 
                 <a 

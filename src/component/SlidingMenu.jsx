@@ -7,7 +7,6 @@ import menuFive from '../assets/img/img.png';
 export default function SlidingMenu() {
     return(
         <div 
-            id="sliding-menu" 
             className="flex justify-self-center gap-[50px] px-[25px] py-[30px] radius-[25px]"
         >
             

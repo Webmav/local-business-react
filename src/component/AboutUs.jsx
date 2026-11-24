@@ -2,7 +2,7 @@ export default function AboutUs() {
     return(
         <div 
             id="about-us"
-            className="px-[100px]"
+            className="px-[75px]"
         >
             <h1 className="text-[12px] md:text-[24px] font-bold">Our Story</h1>
 

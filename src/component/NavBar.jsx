@@ -23,15 +23,15 @@ export default function NavBar() {
     return(
         <nav
             id="nav"
-            className="flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] bg-transparent text-white sticky top-0 z-50"
+            className="flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] bg-black text-white sticky top-0 z-50"
         >
             <NavLink to='/'>
-                <h1 className="text-[] md:text-[] font-bold">Fine Food</h1>
+                <h1 className="text-[] md:text-[28px] font-bold">Fine Food</h1>
             </NavLink>
 
             <ul 
                 id='menu-list' 
-                className="flex font-bold max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px] max-md:text-black max-md:h-[300px] max-md:w-[250px] max-md:justify-center max-md:items-center"
+                className="flex max-md:justify-center items-center font-bold max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px] max-md:text-black max-md:h-[300px] max-md:w-[250px] "
             >
                 <a 
                     href="#hero-cta"
@@ -103,7 +103,7 @@ export default function NavBar() {
             </ul>
 
             <button
-                className="rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 hover:text-yellow-100 max-md:hidden"
+                className="text-[] md:text-[24px] font-bold rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 hover:text-yellow-100 max-md:hidden"
                 onClick={Order}
             >
                 Order

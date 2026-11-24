@@ -2,18 +2,155 @@ export default function Contacts() {
     return(
         <div 
             id="contacts"
-            className=""
+            className="flex flex-col md:items-center px-[75px] py-[24px] md:gap-[12px]"
         >
-            <h1>Get in Touch</h1>
-            <h2>We'd love to hear from you</h2>
+            <h1 className="text-yellow-300 md:text-[14px] ">CONTACT</h1>
+            <h1 className="font-bold md:text-[28px]">Get in Touch</h1>
+            <h2 className="md:text-[20px] text-green-100">We'd love to hear from you. Table bookings and bulk orders welcome.</h2>
 
-            <div className="flex">
-                <div>
-                    <h1>Quick contact</h1>
+            <div className="flex gap-[24px] py-[24px] justify-center mx-auto">
+                <div className="flex flex-col md:gap-[24px] bg-white w-[600px] min-h-[550px] text-black px-[50px] py-[25px] rounded-[24px] shadow-[0rem_0rem_1.5rem_black] ">
+                    <h1 className="font-bold md:text-[28px] ">Quick contact</h1>
+
+                    <a 
+                        href="https://wa.me//971583070144?text=Hi, I'd like to order"
+                        className="px-[24px] py-[24px] md:gap-[24px] rounded-[18px] bg-yellow-400 flex w-full"
+                    >
+                        <div className="flex justify-center items-center">
+                            <svg className="icon | md:h-[40px] md:w-[40px] ">
+                                <use xlinkHref="img/whatsapp.svg#whatsapp-svgrepo-com"></use>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h1>WhatsApp Us</h1>
+                            <h2>Fastest way to order or book</h2>
+                        </div>
+                    </a>
+
+                    <a 
+                        href="https://wa.me//971583070144?text=Hi, I'd like to order."
+                        className="px-[24px] py-[24px] md:gap-[24px] rounded-[18px] bg-green-800 flex w-full text-white"
+                    >
+                        <div className="flex justify-center items-center">
+                            <svg className="icon | md:h-[40px] md:w-[40px]">
+                                <use xlinkHref="img/phone.svg#phone-svgrepo-com"></use>
+                            </svg>
+                        </div> 
+
+                        <div>
+                            <h1>Call now</h1>
+                            <h2 className="text-gray-200">+91 939393****</h2>
+                        </div>
+                    </a>
+
+                    <a 
+                        href="https://wa.me//971583070144?text=Hi, I'd like to order"
+                        className="px-[24px] py-[24px] md:gap-[24px] rounded-[18px] border-2 border-green-800 flex w-full text-green-800"
+                    >
+                        <div className="flex justify-center items-center">
+                            <svg className="icon | md:h-[40px] md:w-[40px]">
+                                <use xlinkHref="img/email.svg#email-1-svgrepo-com"></use>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h1 className="font-bold">Email Us</h1>
+                            <h2 className="text-green-800">fine****@gmail.com</h2>
+                        </div>
+                    </a>
+
+                    <hr className="border-t border-gray-200"/>
+
+                    <a 
+                        href="https://wa.me//971583070144?text=Hi, I'd like to order"
+                        className="px-[24px] pb-[24px] md:gap-[24px] rounded-[18px] flex w-full"
+                    >
+                        <div className="flex justify-center items-center">
+                            <svg className="icon | md:h-[40px] md:w-[40px] ">
+                                <use xlinkHref="img/clock.svg#clock-svgrepo-com"></use>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h1>Opening Hours</h1>
+                            <h2>Mon–Sun · 11am – 11pm</h2>
+                        </div>
+                    </a>
                 </div>
 
                 <div>
-                    <h1>Our Branches</h1>
+                    <h1 className="font-bold text-[] md:text-[24px] ">Our Branches</h1>
+
+                    <div className="grid grid-cols-2 ">
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] shadow-[0rem_0rem_1.5rem_black]">
+                            <div>
+                                <svg className="icon | w-[50px] h-[50px]">
+                                    <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
+                                </svg>
+                            </div>
+
+                            <h1 className="font-bold md:text-[24px] ">Nadapuram</h1>
+                        
+                            <div>
+                                <p className="text-green-800 ">[ Address line ]</p>
+                                <p className="text-green-800 ">+91 93939 3****</p>
+                            </div>
+
+                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                        </div>
+
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] shadow-[0rem_0rem_1.5rem_black]">
+                            <div className=" ">
+                                <svg className="icon | w-[50px] h-[50px]">
+                                    <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
+                                </svg>
+                            </div>
+
+                            <h1 className="font-bold md:text-[24px] ">Kallachi</h1>
+                        
+                            <div>
+                                <p className="text-green-800 ">[ Address line ]</p>
+                                <p className="text-green-800 ">+91 93939 3****</p>
+                            </div>
+
+                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                        </div>
+
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] shadow-[0rem_0rem_1.5rem_black]">
+                            <div className=" ">
+                                <svg className="icon | w-[50px] h-[50px]">
+                                    <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
+                                </svg>
+                            </div>
+
+                            <h1 className="font-bold md:text-[24px] ">Thalassery</h1>
+                        
+                            <div>
+                                <p className="text-green-800 ">[ Address line ]</p>
+                                <p className="text-green-800 ">+91 93939 3****</p>
+                            </div>
+
+                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                        </div>
+
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] shadow-[0rem_0rem_1.5rem_black]">
+                            <div className=" ">
+                                <svg className="icon | w-[50px] h-[50px]">
+                                    <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
+                                </svg>
+                            </div>
+
+                            <h1 className="font-bold md:text-[24px] ">Kozhikode</h1>
+                        
+                            <div>
+                                <p className="text-green-800 ">[ Address line ]</p>
+                                <p className="text-green-800 ">+91 93939 3****</p>
+                            </div>
+
+                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>

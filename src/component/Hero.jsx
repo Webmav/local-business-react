@@ -2,7 +2,7 @@ export default function Hero() {
     return(
         <div 
         id="main-img"
-        className='relative flex justify-center top-[-120px]'
+        className='relative flex justify-center top-[-80px] md:top-[-120px]'
         >
             <img 
                 src="img/Cosme_0.webp"

@@ -29,25 +29,25 @@ export default function NavBar() {
 //Classes of navbar gets changed according to scroll
     function getNavbarClasses() {
         if(isScrolled) {
-            return 'bg-white shadow-[0rem_-1.8rem_4rem_0rem_black]'
+            return 'md:bg-white shadow-[0rem_-1.8rem_4rem_0rem_black]'
         }
         if(isHomePage) {
-            return 'bg-transparent'
+            return 'md:bg-transparent'
         }
 
-        return 'bg-black'
+        return 'md:bg-black'
     }
 
 //Classes of menu gets changed according to scroll
     function getMenuClasses() {
         if(isScrolled) {
-            return 'hover:white text-grey-900'
+            return 'md:hover:white md:text-grey-900'
         }
         if(isHomePage) {
-            return 'text-white'
+            return 'md:text-white'
         }
 
-        return 'text-white'
+        return 'md:text-white'
     }
 
 //Function to perform upon clicking order button in the navigation
@@ -66,6 +66,7 @@ export default function NavBar() {
         menuList.classList.add("max-md:hidden")    
     }
 
+
     return(
         <nav
             id="nav"
@@ -77,13 +78,13 @@ export default function NavBar() {
 
             <ul 
                 id='menu-list' 
-                className="flex max-md:justify-center items-center font-bold max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px] max-md:text-black max-md:h-[300px] max-md:w-[250px] "
+                className="flex max-md:justify-center items-center font-bold max-md:rounded-[12px] max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px max-md:z-150 max-md:text-black max-md:h-[300px] max-md:w-[250px] max-md:shadow-[0rem_0rem_5rem_gray]"
             >
                 <a 
                     href="/#"
                 >
                     <li 
-                        className={`${getMenuClasses()} max-md:hidden`}
+                        className={`${getMenuClasses()}`}
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
@@ -93,7 +94,7 @@ export default function NavBar() {
                 </a>
 
                 <a 
-                    href="#about-us"
+                    href="/#about-us"
                 >
                     <li 
                         className={` ${getMenuClasses()} `}
@@ -106,7 +107,7 @@ export default function NavBar() {
                 </a>
 
                 <a 
-                    href="#menu"
+                    href="/#menu"
                 >
                     <li 
                         className={` ${getMenuClasses()} `}
@@ -119,7 +120,7 @@ export default function NavBar() {
                 </a>
 
                 <a 
-                    href="#contacts"
+                    href="/#contacts"
                 >
                     <li 
                         className={` ${getMenuClasses()} `}

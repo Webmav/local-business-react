@@ -6,8 +6,10 @@ export default function NavBar() {
     const location = useLocation();
     const [menuVisible, setMenuVisible] = useState(false);
 
+//Check if it's on homepage    
     const isHomePage = location.pathname === "/"
 
+//Changes class after scrolling
     useEffect(() => {
         function handleScroll() {
             if(window.scrollY > 750) {
@@ -24,6 +26,7 @@ export default function NavBar() {
         return () => window.removeEventListener("scroll", handleScroll)
     }, [location.pathname])
 
+//Classes of navbar gets changed according to scroll
     function getNavbarClasses() {
         if(isScrolled) {
             return 'bg-white text-black shadow-[0rem_-1.8rem_4rem_0rem_black]'

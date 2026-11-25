@@ -85,21 +85,8 @@ export default function NavBar() {
                         Contacts</li>
                 </a>
 
-                <a 
-                    href="/track"
-                >
-                    <li 
-                        className='hover:text-yellow-100'
-                        onClick={ () => { 
-                            setMenuVisible(false)
-                            menuListClosing()    
-                        } }
-                    >
-                        Track</li>
-                </a>
-
                 <NavLink
-                    to='/admin/orders'
+                    to='/admin/track-orders'
                     onClick={ () => {
                         alert("Please wait a minute ( you may experience server lag).")
                     } }
@@ -111,12 +98,12 @@ export default function NavBar() {
                             menuListClosing()    
                         } }
                     >
-                        Orders</li>
+                        Track Orders</li>
                 </NavLink>
             </ul>
 
             <button
-                className="text-[] md:text-[24px] font-bold rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 hover:text-yellow-100 max-md:hidden"
+                className="text-[] md:text-[24px] font-bold rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 active:md:bg-green-900 hover:text-yellow-100 active:md:text-white max-md:hidden"
                 onClick={Order}
             >
                 Order

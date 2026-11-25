@@ -1,8 +1,39 @@
-import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { NavLink, useLocation } from 'react-router-dom';
 
 export default function NavBar() {
+    const [isScrolled, setIsScrolled] = useState(false);
+    const location = useLocation();
     const [menuVisible, setMenuVisible] = useState(false);
+
+    const isHomePage = location.pathname === "/"
+
+    useEffect(() => {
+        function handleScroll() {
+            if(window.scrollY > 750) {
+                setIsScrolled(true);
+            } else {
+                setIsScrolled(false)
+            }
+        }
+
+        window.addEventListener("scroll", handleScroll);
+
+        handleScroll();
+
+        return () => window.removeEventListener("scroll", handleScroll)
+    }, [location.pathname])
+
+    function getNavbarClasses() {
+        if(isScrolled) {
+            return 'bg-white text-black shadow-[0rem_-1.8rem_4rem_0rem_black]'
+        }
+        if(isHomePage) {
+            return 'bg-transparent text-white'
+        }
+
+        return 'bg-black text-white'
+    }
 
 //Function to perform upon clicking order button in the navigation
     function Order() {
@@ -23,7 +54,7 @@ export default function NavBar() {
     return(
         <nav
             id="nav"
-            className="flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] bg-black text-white sticky top-0 z-50"
+            className={`flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] sticky top-0 z-50 ${getNavbarClasses()}`}
         >
             <NavLink to='/'>
                 <h1 className="text-[] md:text-[28px] font-bold">Fine Food</h1>
@@ -103,7 +134,7 @@ export default function NavBar() {
             </ul>
 
             <button
-                className="text-[] md:text-[24px] font-bold rounded border border-black px-[7.5px] py-[2.5px] hover:bg-green-800 active:md:bg-green-900 hover:text-yellow-100 active:md:text-white max-md:hidden"
+                className="text-[] md:text-[24px] font-bold rounded px-[7.5px] py-[2.5px] hover:bg-green-800 active:md:bg-green-900 hover:text-yellow-100 active:md:text-white max-md:hidden"
                 onClick={Order}
             >
                 Order

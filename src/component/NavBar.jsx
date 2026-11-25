@@ -29,13 +29,25 @@ export default function NavBar() {
 //Classes of navbar gets changed according to scroll
     function getNavbarClasses() {
         if(isScrolled) {
-            return 'bg-white text-black shadow-[0rem_-1.8rem_4rem_0rem_black]'
+            return 'bg-white shadow-[0rem_-1.8rem_4rem_0rem_black]'
         }
         if(isHomePage) {
-            return 'bg-transparent text-white'
+            return 'bg-transparent'
         }
 
-        return 'bg-black text-white'
+        return 'bg-black'
+    }
+
+//Classes of menu gets changed according to scroll
+    function getMenuClasses() {
+        if(isScrolled) {
+            return 'hover:white text-grey-900'
+        }
+        if(isHomePage) {
+            return 'text-white'
+        }
+
+        return 'text-white'
     }
 
 //Function to perform upon clicking order button in the navigation
@@ -60,7 +72,7 @@ export default function NavBar() {
             className={`flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] sticky top-0 z-50 ${getNavbarClasses()}`}
         >
             <NavLink to='/'>
-                <h1 className="text-[] md:text-[28px] font-bold">Fine Food</h1>
+                <h1 className={`text-[] md:text-[28px] font-bold ${getMenuClasses()}`}>Fine Food</h1>
             </NavLink>
 
             <ul 
@@ -71,7 +83,7 @@ export default function NavBar() {
                     href="/#"
                 >
                     <li 
-                        className='hover:text-yellow-100 max-md:hidden'
+                        className={`${getMenuClasses()} max-md:hidden`}
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
@@ -84,7 +96,7 @@ export default function NavBar() {
                     href="#about-us"
                 >
                     <li 
-                        className='hover:text-yellow-100'
+                        className={` ${getMenuClasses()} `}
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
@@ -97,7 +109,7 @@ export default function NavBar() {
                     href="#menu"
                 >
                     <li 
-                        className='hover:text-yellow-100'
+                        className={` ${getMenuClasses()} `}
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
@@ -110,7 +122,7 @@ export default function NavBar() {
                     href="#contacts"
                 >
                     <li 
-                        className='hover:text-yellow-100'
+                        className={` ${getMenuClasses()} `}
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
@@ -126,7 +138,7 @@ export default function NavBar() {
                     } }
                 >
                     <li 
-                        className='hover:text-yellow-100'
+                        className={` ${getMenuClasses()} `}
                         onClick={ () => { 
                             setMenuVisible(false)
                             menuListClosing()    
@@ -137,7 +149,7 @@ export default function NavBar() {
             </ul>
 
             <button
-                className="text-[] md:text-[24px] font-bold rounded px-[7.5px] py-[2.5px] hover:bg-green-800 active:md:bg-green-900 hover:text-yellow-100 active:md:text-white max-md:hidden"
+                className={`text-[] md:text-[24px] font-bold rounded px-[7.5px] py-[2.5px] hover:bg-green-800 active:md:bg-green-900 ${getMenuClasses()} active:md:text-white max-md:hidden`}
                 onClick={Order}
             >
                 Order

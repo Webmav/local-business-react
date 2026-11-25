@@ -97,7 +97,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
     }
 
     return(
-        <section className="bg-indigo-50">
+        <section className="bg-indigo-50 ">
             <div className="container m-auto max-w-2xl py-24">
                 <div>
                     <form onSubmit={updatedOrder} className='bg-white border border-white shadow-xl rounded px-[25px] py-[50px]'>
@@ -108,7 +108,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
                             } }
                         />
                         
-                        <h2 className="text-center text-3xl font-semibold mb-6 mx-auto self-center "> Update Order</h2>
+                        <h2 className="text-center text-3xl font-semibold mb-6 mx-auto self-center ">Update Order</h2>
 
                         <p className='bg-gray-500 rounded px-[10px] py-[2.5px] my-[12.5px] justify-self-start'> Id : {id} </p>
 

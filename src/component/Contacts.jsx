@@ -29,7 +29,7 @@ export default function Contacts() {
                     </a>
 
                     <a 
-                        href="https://wa.me//971583070144?text=Hi, I'd like to order."
+                        href="tel:+91939393****"
                         className="px-[24px] py-[24px] md:gap-[24px] rounded-[18px] bg-green-800 flex w-full text-white hover:shadow-[0rem_0rem_1.5rem_black]"
                     >
                         <div className="flex justify-center items-center">
@@ -45,7 +45,7 @@ export default function Contacts() {
                     </a>
 
                     <a 
-                        href="https://wa.me//971583070144?text=Hi, I'd like to order"
+                        href="mailto:finefood****@gmail.com"
                         className="px-[24px] py-[24px] md:gap-[24px] rounded-[18px] border-2 border-green-800 flex w-full text-green-800 hover:shadow-[0rem_0rem_1.5rem_black]"
                     >
                         <div className="flex justify-center items-center">

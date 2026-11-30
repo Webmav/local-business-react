@@ -39,7 +39,7 @@ export default function NavBar() {
 //Classes of navbar gets changed according to scroll
     function getNavbarClasses() {
         if(isScrolled) {
-            return 'bg-white shadow-[0rem_-1.8rem_4rem_0rem_black]'
+            return 'bg-white'
         }
         if(isHomePage) {
             return 'bg-transparent'
@@ -68,7 +68,6 @@ export default function NavBar() {
         if(isHomePage) {
             return 'md:text-white'
         }
-
         return 'md:text-white'
     }
 
@@ -93,7 +92,7 @@ export default function NavBar() {
     return(
         <nav
             id="nav"
-            className={`flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] sticky top-0 z-50 ${getNavbarClasses()}`}
+            className={`flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] sticky top-0 z-50 shadow-[0rem_-1.8rem_4rem_0rem_black] ${getNavbarClasses()}`}
         >
             <NavLink to='/'>
                 <h1 className={`text-[18px] md:text-[28px] font-bold ${getLogoClasses()}`}>Fine Food</h1>

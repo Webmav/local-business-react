@@ -24,12 +24,12 @@ export default function HeroCta() {
 
             <div className="flex justify-center">
                 <div className="my-[12px] md:my-[25px] max-md:text-[12px] ">
-                    <button className="mx-[12.5px] rounded border border-black px-[4px] md:px-[10px] py-[1.25px] md:py-[2.5px] hover:bg-green-800 hover:text-yellow-100 hover:cursor-pointer active:cursor-default">
+                    <button className="mx-[12.5px] rounded border border-black px-[4px] md:px-[10px] py-[1.25px] md:py-[2.5px] hover:bg-green-800 active:bg-green-800 hover:text-yellow-100 hover:cursor-pointer active:cursor-default">
                         Explore Our Menu
                     </button>
                 
                     <button
-                        className="mx-[12.5px] rounded border border-black px-[4px] md:px-[10px] py-[1.25px] md:py-[2.5px] hover:bg-green-800 hover:text-yellow-100 hover:cursor-pointer active:cursor-default"
+                        className="mx-[12.5px] rounded border border-black px-[4px] md:px-[10px] py-[1.25px] md:py-[2.5px] hover:bg-green-800 active:bg-green-800 hover:text-yellow-100 hover:cursor-pointer active:cursor-default"
                         onClick={Order}
                     >
                         Order Now

@@ -2,14 +2,14 @@ export default function Contacts() {
     return(
         <div 
             id="contacts"
-            className="flex flex-col md:items-center px-[75px] py-[24px] md:gap-[12px] scroll-my-[5rem]"
+            className="flex flex-col md:items-center px-[75px] py-[24px] md:gap-[12px] scroll-my-[5rem] max-md:relative max-md:top-[-50px]"
         >
-            <h1 className="text-yellow-300 text-[8px] md:text-[14px] ">CONTACT</h1>
-            <h1 className="font-bold text-[16px] md:text-[28px]">Get in Touch</h1>
-            <h2 className="text-[12px] md:text-[20px] text-green-100">We'd love to hear from you. Table bookings and bulk orders welcome.</h2>
+            <h1 className="text-yellow-300 text-[8px] md:text-[14px] max-md:text-center">CONTACT</h1>
+            <h1 className="font-bold text-[16px] md:text-[28px] max-md:text-center">Get in Touch</h1>
+            <h2 className="text-[12px] md:text-[20px] text-green-100 max-md:text-center">We'd love to hear from you. Table bookings and bulk orders welcome.</h2>
 
-            <div className="flex gap-[24px] py-[24px] justify-center mx-auto">
-                <div className="flex flex-col gap-[12px] md:gap-[24px] bg-white w-[250px] md:w-[600px] h-[350px] md:h-[575px] text-black px-[24px] md:px-[50px] py-[7px] py-[12.5px] rounded-[24px] ">
+            <div className="flex max-md:flex-col gap-[24px] py-[24px] justify-center mx-auto">
+                <div className="flex flex-col gap-[12px] md:gap-[24px] bg-white w-[250px] md:w-[600px] h-[306px] md:h-[575px] text-black px-[24px] md:px-[50px] py-[7px] py-[12.5px] rounded-[24px] ">
                     <h1 className="font-bold md:text-[28px] ">Quick contact</h1>
 
                     <a 
@@ -79,75 +79,75 @@ export default function Contacts() {
                 </div>
 
                 <div>
-                    <h1 className="font-bold text-[] md:text-[24px] ">Our Branches</h1>
+                    <h1 className="font-bold text-[] md:text-[24px] max-md:text-center">Our Branches</h1>
 
-                    <div className="grid grid-cols-2 ">
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                    <div className="grid grid-cols-2 max-md:grid-cols-1 ">
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
                             <div>
-                                <svg className="icon | w-[50px] h-[50px]">
+                                <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
                                 </svg>
                             </div>
 
-                            <h1 className="font-bold md:text-[24px] ">Nadapuram</h1>
+                            <h1 className="font-bold text-[16px] md:text-[24px] ">Nadapuram</h1>
                         
                             <div>
-                                <p className="text-green-800 ">[ Address line ]</p>
-                                <p className="text-green-800 ">+91 93939 3****</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">[ Address line ]</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">+91 93939 3****</p>
                             </div>
 
-                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                            <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
                         </div>
 
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
                             <div className=" ">
-                                <svg className="icon | w-[50px] h-[50px]">
+                                <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
                                 </svg>
                             </div>
 
-                            <h1 className="font-bold md:text-[24px] ">Kallachi</h1>
+                            <h1 className="font-bold text-[16px] md:text-[24px] ">Kallachi</h1>
                         
                             <div>
-                                <p className="text-green-800 ">[ Address line ]</p>
-                                <p className="text-green-800 ">+91 93939 3****</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">[ Address line ]</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">+91 93939 3****</p>
                             </div>
 
-                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                            <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
                         </div>
 
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
                             <div className=" ">
-                                <svg className="icon | w-[50px] h-[50px]">
+                                <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
                                 </svg>
                             </div>
 
-                            <h1 className="font-bold md:text-[24px] ">Thalassery</h1>
+                            <h1 className="font-bold text-[16px] md:text-[24px] ">Thalassery</h1>
                         
                             <div>
-                                <p className="text-green-800 ">[ Address line ]</p>
-                                <p className="text-green-800 ">+91 93939 3****</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">[ Address line ]</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">+91 93939 3****</p>
                             </div>
 
-                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                            <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
                         </div>
 
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[350px] h-[250px] mx-[12px] my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
                             <div className=" ">
-                                <svg className="icon | w-[50px] h-[50px]">
+                                <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
                                 </svg>
                             </div>
 
-                            <h1 className="font-bold md:text-[24px] ">Kozhikode</h1>
+                            <h1 className="font-bold text-[16px] md:text-[24px] ">Kozhikode</h1>
                         
                             <div>
-                                <p className="text-green-800 ">[ Address line ]</p>
-                                <p className="text-green-800 ">+91 93939 3****</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">[ Address line ]</p>
+                                <p className="text-green-800 text-[12px] md:text-[16px]">+91 93939 3****</p>
                             </div>
 
-                            <h3 className="font-bold text-[16px] text-green-900 ">Get directions &#8594;</h3>
+                            <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
                         </div>
                     </div>
                 </div>

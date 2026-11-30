@@ -8,7 +8,7 @@ export default function HeroCta() {
     return(
         <div 
             id='menu' 
-            className="max-md:px-[25px] py-[25px] scroll-my-[5rem] max-md:relative max-md:top-[-50px]"
+            className="max-md:px-[25px] py-[25px] scroll-my-[5rem] "
         >
             <div className="flex justify-center">
                 <h2 className="font-bold text-m text-center md:text-2xl md:my-[15px] max-md:max-w-[300px]">The True Taste of Nadapuram, Crafted for Connoisseurs.</h2>

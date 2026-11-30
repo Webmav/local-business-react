@@ -12,10 +12,20 @@ export default function NavBar() {
 //Changes class after scrolling
     useEffect(() => {
         function handleScroll() {
-            if(window.scrollY > 750) {
-                setIsScrolled(true);
+            const menuButton = document.getElementById("menu-button")
+
+            if(window.getComputedStyle(menuButton).display == "block") {
+                if(window.scrollY > 250) {
+                    setIsScrolled(true);
+                } else {
+                    setIsScrolled(false)
+                }
             } else {
-                setIsScrolled(false)
+                if(window.scrollY > 750) {
+                    setIsScrolled(true);
+                } else {
+                    setIsScrolled(false)
+                }
             }
         }
 
@@ -29,13 +39,25 @@ export default function NavBar() {
 //Classes of navbar gets changed according to scroll
     function getNavbarClasses() {
         if(isScrolled) {
-            return 'md:bg-white shadow-[0rem_-1.8rem_4rem_0rem_black]'
+            return 'bg-white shadow-[0rem_-1.8rem_4rem_0rem_black]'
         }
         if(isHomePage) {
-            return 'md:bg-transparent'
+            return 'bg-transparent'
         }
 
-        return 'md:bg-black'
+        return 'bg-black'
+    }
+
+//Classes of logo gets changed according to scroll
+    function getLogoClasses() {
+        if(isScrolled) {
+            return 'hover:text-white text-grey-100'
+        }
+        if(isHomePage) {
+            return 'text-white'
+        }
+
+        return 'text-white'
     }
 
 //Classes of menu gets changed according to scroll
@@ -49,6 +71,7 @@ export default function NavBar() {
 
         return 'md:text-white'
     }
+
 
 //Function to perform upon clicking order button in the navigation
     function Order() {
@@ -73,12 +96,12 @@ export default function NavBar() {
             className={`flex justify-between px-[25px] md:px-[75px] py-[12.5px] md:py-[25px] sticky top-0 z-50 ${getNavbarClasses()}`}
         >
             <NavLink to='/'>
-                <h1 className={`text-[] md:text-[28px] font-bold ${getMenuClasses()}`}>Fine Food</h1>
+                <h1 className={`text-[18px] md:text-[28px] font-bold ${getLogoClasses()}`}>Fine Food</h1>
             </NavLink>
 
             <ul 
                 id='menu-list' 
-                className="flex max-md:justify-center items-center font-bold max-md:rounded-[12px] max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px max-md:z-150 max-md:text-black max-md:h-[300px] max-md:w-[250px] max-md:shadow-[0rem_0rem_5rem_gray]"
+                className="flex max-md:justify-center items-center font-bold max-md:rounded-[12px] max-md:hidden max-md:flex-col max-md:absolute max-md:top-[200%] max-md:right-[18%] max-md:bg-white max-md:px-[10px] max-md:py-[10px max-md:z-150 max-md:text-black max-md:h-[300px] max-md:w-[250px] max-md:shadow-[0rem_0rem_1rem_black]"
             >
                 <a 
                     href="/#"
@@ -157,6 +180,7 @@ export default function NavBar() {
             </button>
 
             <button 
+                id='menu-button'
                 className="md:hidden"
                 onClick={ () => { 
                     if(menuVisible) {

@@ -2,7 +2,7 @@ export default function Contacts() {
     return(
         <div 
             id="contacts"
-            className="flex flex-col md:items-center px-[75px] py-[24px] md:gap-[12px] scroll-my-[5rem] "
+            className="flex flex-col md:items-center px-[50px] py-[24px] md:gap-[12px] scroll-my-[5rem] "
         >
             <h1 className="text-yellow-300 text-[8px] md:text-[14px] max-md:text-center">CONTACT</h1>
             <h1 className="font-bold text-[16px] md:text-[28px] max-md:text-center">Get in Touch</h1>

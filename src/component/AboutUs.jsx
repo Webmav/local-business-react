@@ -2,7 +2,7 @@ export default function AboutUs() {
     return(
         <div 
             id="about-us"
-            className="flex flex-col gap-[12px] items-center px-[75px] scroll-my-[7.5rem]  "
+            className="flex flex-col gap-[12px] items-center px-[75px] scroll-my-[7.5rem] md:scroll-my-[11girem] "
         >
             <h1 className="text-[25px] md:text-[50px] font-bold relative top-[-30px] md:top-[-45px]">Our Story</h1>
 

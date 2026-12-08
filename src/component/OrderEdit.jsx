@@ -178,7 +178,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
                                     onClick={ (e) => {
                                         e.preventDefault()
 
-                                        setOrderOnePrice("Heey")
+                                        setOrderOnePrice("")
                                     } }
                                 >
                                     =₹
@@ -220,7 +220,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
                                         onClick={ (e) => {
                                             e.preventDefault()
 
-                                            setOrderTwoPrice("Heey")
+                                            setOrderTwoPrice("")
                                         } }
                                     >
                                         =₹
@@ -263,7 +263,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
                                         onClick={ (e) => {
                                             e.preventDefault()
 
-                                            setOrderThreePrice("Heey")
+                                            setOrderThreePrice("")
                                         } }
                                     >
                                         =₹
@@ -306,7 +306,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
                                         onClick={ (e) => {
                                             e.preventDefault()
 
-                                            setOrderFourPrice("Heey")
+                                            setOrderFourPrice("")
                                         } }
                                     >
                                         =₹
@@ -349,7 +349,7 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
                                         onClick={ (e) => {
                                             e.preventDefault()
 
-                                            setOrderFivePrice("Heey")
+                                            setOrderFivePrice("")
                                         } }
                                     >
                                         =₹

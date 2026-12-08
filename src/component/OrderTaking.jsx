@@ -1431,7 +1431,7 @@ export default function OrderTaking({ addOrderSubmit }) {
         <div className="flex justify-center">
             <div
                 id="order-menu"
-                className = "absolute top-[10%] drop-shadow-2xl rounded-xl bg-white max-md:w-[325px] md:w-[750px] hidden z-49"
+                className = "absolute top-[60%] md:top-[115%] drop-shadow-2xl rounded-xl bg-white max-md:w-[325px] md:w-[750px] hidden z-49"
             >
                 <button
                     className="absolute top-[25px] md:top-[50px] right-[25px] md:right-[50px] "

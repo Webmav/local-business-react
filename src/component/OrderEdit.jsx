@@ -97,8 +97,8 @@ export default function OrderEdit({ UpdatedOrderSubmit }) {
     }
 
     return(
-        <section className="bg-indigo-50 ">
-            <div className="container m-auto max-w-2xl py-24">
+        <section className="bg-indigo-50">
+            <div className="container m-auto max-w-2xl md:py-24">
                 <div>
                     <form onSubmit={updatedOrder} className='bg-white border border-white shadow-xl rounded px-[25px] py-[50px]'>
                         <FaArrowLeft 

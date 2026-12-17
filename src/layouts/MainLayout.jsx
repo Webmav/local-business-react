@@ -54,7 +54,7 @@ export default function MainLayout() {
                         <div className='grid justify-center mx-[50px] my-[50px] min-h-[535px] '>
                             <h1 className='justify-self-center text-3xl my-[25px]'>Orders :</h1>
 
-                            <div className="flex flex-wrap">
+                            <div className="flex md:flex-wrap max-md:flex-col">
                                 <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
                                         <Skeleton count={1} />
                                 </Skeleton>

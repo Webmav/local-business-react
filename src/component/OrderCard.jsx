@@ -7,7 +7,7 @@ export default function OrderCard() {
     const { revalidate } = useRevalidator();
 
     return(
-        <div className="flex flex-wrap">
+        <div className="flex md:flex-wrap max-md:flex-col">
             {order.map((orderItem) => (
                 <div className="grid border border-black w-[250px] my-[25px] mx-[25px] px-[15px] py-[10px] " key={orderItem.id}>
                     <h1> Name : {orderItem.name} </h1>

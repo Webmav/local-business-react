@@ -1,4 +1,4 @@
-import { Outlet, useRevalidator, useNavigation } from 'react-router-dom';
+import { Outlet, useRevalidator, useNavigation, useLocation } from 'react-router-dom';
 import { supabase } from '../lib/supabase'
 import Skeleton from 'react-loading-skeleton';
 import { SkeletonTheme } from 'react-loading-skeleton'
@@ -11,6 +11,7 @@ import OrderTaking from '../component/OrderTaking';
 export default function MainLayout() {
     const { revalidate } = useRevalidator()
     const navigation = useNavigation()
+    const location = useLocation()
     const isLoading = navigation.state === "loading";
 
     // //Add Order locally
@@ -50,24 +51,24 @@ export default function MainLayout() {
             <NavBar/>
                 <OrderTaking addOrderSubmit={ AddOrder }/>
                 { isLoading ? 
-                    (
-                        <div className='grid justify-center mx-[50px] my-[50px] min-h-[535px] '>
-                            <h1 className='justify-self-center text-3xl my-[25px]'>Orders :</h1>
+                    ( 
+                        ( (navigation.location?.pathname == "/admin/track-orders") ? 
+                            (
+                                <div className='grid justify-center mx-[50px] my-[50px] min-h-[535px] '>
+                                    <h1 className='justify-self-center text-3xl my-[25px]'>Orders :</h1>
 
-                            <div className="flex md:flex-wrap max-md:flex-col">
-                                <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
-                                        <Skeleton count={1} />
-                                </Skeleton>
+                                    <div className="flex md:flex-wrap max-md:flex-col">
+                                        <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
 
-                                <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
-                                        <Skeleton count={1} />
-                                </Skeleton>
+                                        <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
 
-                                <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
-                                        <Skeleton count={1} />
-                                </Skeleton>
-                            </div>
-                        </div>
+                                        <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
+                                    </div>
+                                </div>
+                            ) :
+                            ( <h1>Hi</h1> )
+                        )
+
                     ) : 
                     <Outlet /> 
                 }

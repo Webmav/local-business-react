@@ -82,7 +82,11 @@ export default function Contacts() {
                     <h1 className="font-bold text-[] md:text-[24px] max-md:text-center">Our Branches</h1>
 
                     <div className="grid grid-cols-2 max-md:grid-cols-1 ">
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <a 
+                            href="https://www.google.com/maps?cid=15744182683446636236&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+                            target="_blank"
+                            className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                        >
                             <div>
                                 <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
@@ -97,9 +101,13 @@ export default function Contacts() {
                             </div>
 
                             <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
-                        </div>
+                        </a>
 
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <a 
+                            href="https://www.google.com/maps/place/Kallachi,+Keralam+673506/@11.6869097,75.6730073,16z/data=!3m1!4b1!4m6!3m5!1s0x3ba68034b52c5171:0x67133b5da4e76ad7!8m2!3d11.6863255!4d75.6775363!16s%2Fg%2F1tdz37rm?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank"
+                            className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                        >
                             <div className=" ">
                                 <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
@@ -114,9 +122,13 @@ export default function Contacts() {
                             </div>
 
                             <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
-                        </div>
+                        </a>
 
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <a
+                            href="https://www.google.com/maps/place/Thalassery,+Keralam/@11.7655312,75.4591216,13z/data=!3m1!4b1!4m6!3m5!1s0x3ba4265aa19eeb65:0xf5e6181d3e97d10e!8m2!3d11.7491424!4d75.4890346!16zL20vMDRrdzQx?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank" 
+                            className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                        >
                             <div className=" ">
                                 <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
@@ -131,9 +143,13 @@ export default function Contacts() {
                             </div>
 
                             <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
-                        </div>
+                        </a>
 
-                        <div className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]">
+                        <a
+                            href="https://www.google.com/maps/place/Kozhikode,+Keralam/@11.2555555,75.7284136,12z/data=!3m1!4b1!4m6!3m5!1s0x3ba65938563d4747:0x32150641ca32ecab!8m2!3d11.2488425!4d75.783921!16zL20vMGZrYmg?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank" 
+                            className="flex flex-col justify-center md:gap-[12px] w-[250px] md:w-[350px] h-[150px] md:h-[250px] md:mx-[12px] my-[6px] md:my-[12px] px-[24px] py-[24px] bg-gray-200 text-black rounded-[12px] hover:shadow-[0rem_0rem_1.5rem_black]"
+                        >
                             <div className=" ">
                                 <svg className="icon | w-[25px] h-[25px]">
                                     <use xlinkHref="img/location-icon.svg#location-svgrepo-com"></use>
@@ -148,7 +164,7 @@ export default function Contacts() {
                             </div>
 
                             <h3 className="font-bold text-[12px] md:text-[16px] text-green-900 ">Get directions &#8594;</h3>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </div>

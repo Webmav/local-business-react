@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@google/genai": "^3.9.0",
+    "@supabase/server": "^1.10.0",
     "@supabase/supabase-js": "^2.118.0",
     "@tailwindcss/vite": "^4.3.3",
     "json-server": "^1.0.0-beta.15",

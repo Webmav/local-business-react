@@ -5,6 +5,9 @@ import {
     RouterProvider
  } from "react-router-dom";
 
+import { SkeletonTheme } from 'react-loading-skeleton'
+import 'react-loading-skeleton/dist/skeleton.css'
+
 import MainLayout from "./layouts/MainLayout";
 import HomePage from './pages/HomePage';
 import AdminPage from "./pages/AdminPage";
@@ -30,7 +33,9 @@ const router = createBrowserRouter(
 export default function App() {
   return (
     <>
-        <RouterProvider router={router} />
+        <SkeletonTheme baseColor="#313131" highlightColor="#525252">
+            <RouterProvider router={router} />
+        </SkeletonTheme>
     </>
   )
 }

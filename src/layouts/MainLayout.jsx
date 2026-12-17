@@ -1,5 +1,8 @@
-import { Outlet, useRevalidator } from 'react-router-dom';
+import { Outlet, useRevalidator, useNavigation } from 'react-router-dom';
 import { supabase } from '../lib/supabase'
+import Skeleton from 'react-loading-skeleton';
+import { SkeletonTheme } from 'react-loading-skeleton'
+import 'react-loading-skeleton/dist/skeleton.css'
 
 import NavBar from '../component/NavBar';
 import Footer from '../component/Footer';
@@ -7,6 +10,8 @@ import OrderTaking from '../component/OrderTaking';
 
 export default function MainLayout() {
     const { revalidate } = useRevalidator()
+    const navigation = useNavigation()
+    const isLoading = navigation.state === "loading";
 
     // //Add Order locally
     // async function AddOrder(newOrder) {
@@ -44,7 +49,28 @@ export default function MainLayout() {
         <>
             <NavBar/>
                 <OrderTaking addOrderSubmit={ AddOrder }/>
-                <Outlet />
+                { isLoading ? 
+                    (
+                        <div className='grid justify-center mx-[50px] my-[50px] min-h-[535px] '>
+                            <h1 className='justify-self-center text-3xl my-[25px]'>Orders :</h1>
+
+                            <div className="flex flex-wrap">
+                                <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
+                                        <Skeleton count={1} />
+                                </Skeleton>
+
+                                <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
+                                        <Skeleton count={1} />
+                                </Skeleton>
+
+                                <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] "> 
+                                        <Skeleton count={1} />
+                                </Skeleton>
+                            </div>
+                        </div>
+                    ) : 
+                    <Outlet /> 
+                }
             <Footer />
         </>
     )

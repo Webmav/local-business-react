@@ -156,9 +156,6 @@ export default function NavBar() {
 
                 <NavLink
                     to='/admin/track-orders'
-                    onClick={ () => {
-                        alert("Please wait a minute ( you may experience server lag).")
-                    } }
                 >
                     <li 
                         className={` ${getMenuClasses()} `}

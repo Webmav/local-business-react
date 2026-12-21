@@ -37,7 +37,7 @@ export default function AiChatButton() {
     // }, [])
 
     return(
-            <div id='ai-chat-button' className={`flex justify-end sticky bottom-[7.5%] md:bottom-[7.5%] right-[7.5%] md:right-[5%] px-[25px] md:px-[50px]`}>
+            <div id='ai-chat-button' className={`flex justify-end fixed bottom-[5%] md:bottom-[7.5%] right-[2.5%] md:right-[0%] px-[25px] md:px-[50px]`}>
                 <button
                     onClick={() => {
                         const aiChat = document.getElementById("ai-chat")

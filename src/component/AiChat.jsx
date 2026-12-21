@@ -127,7 +127,7 @@ export default function AiChat() {
     }
 
     return(
-            <div id='ai-chat' className="flex justify-end sticky bottom-[7.5%] md:bottom-[7.5%] right-[7.5%] md:right-[5%] hidden">
+            <div id='ai-chat' className="flex justify-end fixed bottom-[5%] md:bottom-[7.5%] right-[2.5%] md:right-[0%] hidden">
                 <div className='border bg-white rounded h-[600px] w-[277px] md:min-w-[350px] mx-[25px] md:mx-[50px] '>
                     <button
                         onClick={() => {
@@ -163,7 +163,12 @@ export default function AiChat() {
                                 }}
                                 placeholder='Type here...'
                             />
-                            <button className="border rounded" onClick={aiRun}>
+                            <button 
+                                className="border rounded px-3" 
+                                onClick={() => {
+                                    aiRun()
+                                }}
+                            >
                                 Send
                             </button>
                             {/* <button onClick={() => {

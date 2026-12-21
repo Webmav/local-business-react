@@ -166,14 +166,18 @@ export default function NavBar() {
                     >
                         Track Orders</li>
                 </NavLink>
-            </ul>
 
-            <button
-                className={`text-[] md:text-[24px] font-bold rounded px-[7.5px] py-[2.5px] hover:bg-green-800 active:md:bg-green-900 ${getMenuClasses()} active:md:text-white max-md:hidden`}
-                onClick={Order}
-            >
-                Order
-            </button>
+                <button
+                    className={`text-[] md:text-[24px] font-bold rounded px-[7.5px] py-[2.5px] md:hover:bg-green-800 md:active:md:bg-green-900 ${getMenuClasses()} active:md:text-white`}
+                    onClick={() => {
+                        setMenuVisible(false)
+                        menuListClosing()
+                        Order()
+                    }}
+                >
+                    Order
+                </button>
+            </ul>
 
             <button 
                 id='menu-button'

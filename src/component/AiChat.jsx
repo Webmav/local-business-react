@@ -127,7 +127,7 @@ export default function AiChat() {
     }
 
     return(
-            <div id='ai-chat' className="flex justify-end fixed bottom-[5%] md:bottom-[7.5%] right-[2.5%] md:right-[0%] hidden">
+            <div id='ai-chat' className="flex justify-end fixed bottom-[5%] md:bottom-[7.5%] right-[2.5%] md:right-[0%] hidden z-100">
                 <div className='border bg-white rounded h-[600px] w-[277px] md:min-w-[350px] mx-[25px] md:mx-[50px] '>
                     <button
                         onClick={() => {

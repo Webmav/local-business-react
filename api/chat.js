@@ -1,6 +1,6 @@
-const { GoogleGenAI } = require("@google/genai")
+import { GoogleGenAI } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: import.meta.env.GEMINI_API_KEY })
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY })
 
 const mySystemInstructions = `
     <role>
@@ -45,7 +45,7 @@ const mySystemInstructions = `
 `;
 
 export default async function handler(req, res) {
-    if(req.method !== POST) {
+    if(req.method !== 'POST') {
         return res.status(404).json({ error: "Method not allowed" })
     }
 

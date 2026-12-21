@@ -15,13 +15,11 @@ import { AdminLoader } from "./component/AdminLoader";
 import NotFoundPage from "./pages/NotFoundPage";
 import OrderEditPage from "./pages/OrderEditPage";
 import OrderLoader from "./component/OrderLoader";
-import AiChat from "./component/AiChat";
 
 const router = createBrowserRouter(
     createRoutesFromElements(
         <Route path='/' element={<MainLayout />}>
             <Route path='/' element={<HomePage />} />
-            <Route path='/ai' element={<AiChat />} />
             <Route path='/admin/track-orders' element={<AdminPage />} loader={AdminLoader} />
             <Route path='/admin/orders/edit-order/:id' element={<OrderEditPage />} loader={OrderLoader} />
             {/* <Route path='/admin/orders/:id' element={<OrderEditPage />} loader={OrderLoader} /> */}

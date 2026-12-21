@@ -7,6 +7,7 @@ import 'react-loading-skeleton/dist/skeleton.css'
 import NavBar from '../component/NavBar';
 import Footer from '../component/Footer';
 import OrderTaking from '../component/OrderTaking';
+import AiChatWidgetPack from '../component/AiChatWidgetPack';
 
 export default function MainLayout() {
     const { revalidate } = useRevalidator()
@@ -49,29 +50,30 @@ export default function MainLayout() {
     return (
         <>
             <NavBar/>
-                <OrderTaking addOrderSubmit={ AddOrder }/>
-                { isLoading ? 
-                    ( 
-                        ( (navigation.location?.pathname == "/admin/track-orders") ? 
-                            (
-                                <div className='grid justify-center mx-[50px] my-[50px] min-h-[535px] '>
-                                    <h1 className='justify-self-center text-3xl my-[25px]'>Orders :</h1>
+            <OrderTaking addOrderSubmit={ AddOrder }/>
+            { isLoading ? 
+                ( 
+                    ( (navigation.location?.pathname == "/admin/track-orders") ? 
+                        (
+                            <div className='grid justify-center mx-[50px] my-[50px] min-h-[535px] '>
+                                <h1 className='justify-self-center text-3xl my-[25px]'>Orders :</h1>
 
-                                    <div className="flex md:flex-wrap max-md:flex-col">
-                                        <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
+                                <div className="flex md:flex-wrap max-md:flex-col">
+                                    <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
 
-                                        <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
+                                    <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
 
-                                        <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
-                                    </div>
+                                    <Skeleton count={1} width={250} height={250} className="grid border border-black my-[25px] mx-[25px] px-[15px] py-[10px] " /> 
                                 </div>
-                            ) :
-                            ( <h1>Hi</h1> )
-                        )
+                            </div>
+                        ) :
+                        ( <h1>Hi</h1> )
+                    )
 
-                    ) : 
-                    <Outlet /> 
-                }
+                ) : 
+                <Outlet /> 
+            }
+            <AiChatWidgetPack />
             <Footer />
         </>
     )

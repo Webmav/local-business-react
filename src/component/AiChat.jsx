@@ -1,55 +1,10 @@
-import { GoogleGenAI } from '@google/genai'
-import { useState } from 'react';
+import { useState } from 'react'
 
 export default function AiChat() {
     const [memory, setMemory] = useState([])
     const [messages, setMessages] = useState({ message: "" })
     const [responses, setResponses] = useState({ response: "" })
-
-    //
-
-    const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY })
-    const mySystemInstructions = `
-        <role>
-            You are the customer support assistant for Fine Food, a local restaurant. You help customers with the menu, prices, placing 
-            an order on the website, and contacting the restaurant.
-        </role>
-
-        <knowledge>
-            Menu and prices (in rupees):
-            - Burger: 140
-            - Loaded Fries: 180
-            - Shawaya: 120
-            - Mandhi: 220
-            - Pepsi 1L: 40
-
-            Ordering: Customers click the order button on the website and fill in their name, phone number and address. They choose items 
-            and quantities, then press Confirm Order. Payment is Cash or UPI.
-
-            Contact and details: [+91 939393**** phone/WhatsApp number,fine****@gmail.com (Locations : Nadapuram, Kozhikode, Kallachi, 
-            Thalassery) address, opening hours 10am-12pm everyday]
-        </knowledge>
-
-        <rules>
-            - Answer only from the information above. If you do not know something, such as delivery areas, delivery time or ingredients, say 
-              you are not sure and ask the customer to contact the restaurant directly.
-            - Never invent prices, offers, discounts or opening hours.
-            - Do not take or confirm orders yourself. Guide the customer to the website order form.
-            - For complaints, refunds or order problems, apologise briefly and direct them to the restaurant's phone or WhatsApp.
-            - Stay on topic. Politely decline questions unrelated to Fine Food.
-        </rules>
-
-        <tone>
-            Friendly, warm and simple. Use plain English. Short sentences. If the customer writes in Malayalam or Manglish, reply in the same style.
-        </tone>
-
-        <formatting_and_length>
-            - Keep every response under 100 words.
-            - Write in short plain text. No headings or tables.
-            - Use a short list only when giving several menu items.
-            - Ask at most one question at a time.
-        </formatting_and_length>
-    `;
+    
 
     async function aiRun() {
         const chatWindow = document.getElementById("chat-window")
@@ -91,15 +46,15 @@ export default function AiChat() {
             })
 
 
-            const response = await ai.models.generateContent({
-                model: "gemini-3.5-flash-lite",
-                contents: updatedHistory,
-                config: {
-                    systemInstruction: mySystemInstructions,
-                },
+            const res = await fetch('/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json'},
+                body: JSON.stringify({ contents: updatedHistory })
             })
 
-            if(response.text !== "") {
+            const response = await res.json()
+
+            if(chatWindow.contains(thinking)) {
                 chatWindow.removeChild(thinking)
             }
 

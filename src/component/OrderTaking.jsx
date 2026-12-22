@@ -1486,7 +1486,7 @@ export default function OrderTaking({ addOrderSubmit }) {
                             />
                         </li>
                     </ul>
-                    <div id="Order">
+                    <div id="Order" className='overflow-y-auto'>
                         {/* <input type="checkbox" className="ml-[50px] mr-[7.5px] "/>Manual */}
                         <div className='mb-[20px]'>
                             <p> Order #1 : </p>
